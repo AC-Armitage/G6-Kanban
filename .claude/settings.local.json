@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(npx tsc *)",
+      "Bash(timeout 90 npm install lucide-react)",
+      "Bash(npm run *)",
+      "Bash(python3 -c \"import sys,json;t=json.load\\(sys.stdin\\)['task'];print\\('priority=',t['priority'],'| due=',t['dueDate'],'| desc=',t['description']\\)\")",
+      "Bash(python3 -c \"import sys,json;d=json.load\\(sys.stdin\\);print\\('top keys:',list\\(d.keys\\(\\)\\)\\);print\\(json.dumps\\(d, indent=1\\)[:600]\\)\")",
+      "Bash(pkill -f \"tsx watch server.ts\")"
+    ]
+  }
+}
